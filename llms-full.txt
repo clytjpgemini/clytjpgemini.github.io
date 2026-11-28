@@ -1,0 +1,34 @@
+# Hakimi Edge — Open-Source Security, GEO & x402 MCP Developer Suite
+
+> Free, zero-dependency Cloudflare Workers web tools, live README SVG badges, and x402 v2 (Base & Solana Mainnet USDC) pay-per-request edge APIs built for developers and AI agents.
+
+Canonical: https://clytjpgemini.github.io/
+
+## Live Tools & APIs
+
+- [DomainCheck Security Grader](https://domaincheck.clytjpgemini.workers.dev/): Free instant SPF, DMARC, MX, CAA, IPv6, DNSSEC & HTTP security header (HSTS/CSP/XFO) grader, live SVG badges, and $0.01/$0.02 x402 bulk API.
+- [LLMsReady AI-Readiness & llms.txt Auditor](https://llmsready.clytjpgemini.workers.dev/): Free GEO & AI-readiness grader (/llms.txt, robots.txt AI bots, JSON-LD, token efficiency), 1-click /llms.txt generator, live SVG badges, and $0.01/$0.02 x402 bulk API.
+- [AgentKit x402 Edge API & MCP Server](https://agentkit.clytjpgemini.workers.dev/): Pay-per-request x402 v2 API ($0.005-$0.01 Base/Solana USDC) and Streamable HTTP MCP server (/mcp) for DNS audits, HTTP headers, URL-to-Markdown, RSS digests, and Base/Solana balances.
+
+## Machine Discovery
+
+- [AgentKit x402 Manifest](https://agentkit.clytjpgemini.workers.dev/.well-known/x402)
+- [AgentKit MCP Manifest](https://agentkit.clytjpgemini.workers.dev/mcp.json)
+- [DomainCheck x402 Manifest](https://domaincheck.clytjpgemini.workers.dev/.well-known/x402)
+- [LLMsReady x402 Manifest](https://llmsready.clytjpgemini.workers.dev/.well-known/x402)
+- [GitHub Organization](https://github.com/clytjpgemini)
+
+## Endpoint Quick Reference
+
+- DomainCheck Web UI: https://domaincheck.clytjpgemini.workers.dev/?domain=cloudflare.com
+- DomainCheck Live SVG Badge: https://domaincheck.clytjpgemini.workers.dev/badge?domain=cloudflare.com
+- DomainCheck Paid Bulk Audit (x402 $0.02 USDC): POST https://domaincheck.clytjpgemini.workers.dev/api/v1/bulk-audit
+- LLMsReady Web UI: https://llmsready.clytjpgemini.workers.dev/?domain=antigravity.google
+- LLMsReady Live SVG Badge: https://llmsready.clytjpgemini.workers.dev/badge?domain=antigravity.google
+- LLMsReady Paid Audit (x402 $0.01 USDC): GET https://llmsready.clytjpgemini.workers.dev/api/v1/audit?domain=cloudflare.com
+- AgentKit Streamable HTTP MCP: POST https://agentkit.clytjpgemini.workers.dev/mcp
+- AgentKit Paid DNS Audit (x402 $0.01 USDC): GET https://agentkit.clytjpgemini.workers.dev/v1/dns/audit?domain=github.com
+- AgentKit Paid HTTP Headers Audit (x402 $0.005 USDC): GET https://agentkit.clytjpgemini.workers.dev/v1/http/headers-audit?url=https://cloudflare.com
+- AgentKit Paid URL-to-Markdown (x402 $0.01 USDC): GET https://agentkit.clytjpgemini.workers.dev/v1/web/extract?url=https://example.com
+- AgentKit Paid RSS Digest (x402 $0.005 USDC): GET https://agentkit.clytjpgemini.workers.dev/v1/web/feed?url=https://blog.cloudflare.com/rss/
+- AgentKit Paid Balance Snapshot (x402 $0.005 USDC): GET https://agentkit.clytjpgemini.workers.dev/v1/crypto/balance?chain=base&address=0x438491c605533C8C651664B567CDA0a2009b9ec0
